@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediaworkbench"
+version = "0.3.0"
+description = "A friendly desktop workbench for ImageMagick and FFmpeg"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.7"]
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+urls = { Homepage = "https://github.com/buzzdead/MediaWorkbench", Issues = "https://github.com/buzzdead/MediaWorkbench/issues" }
+keywords = ["imagemagick", "ffmpeg", "image", "video", "qt"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: X11 Applications :: Qt",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+    "Topic :: Multimedia :: Video :: Conversion",
+]
+
+[project.scripts]
+mediaworkbench = "mediaworkbench.app:main"
+mwb = "mediaworkbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mediaworkbench = ["assets/*.svg"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["packaging/io.github.buzzdead.MediaWorkbench.desktop"]
+"share/icons/hicolor/scalable/apps" = ["src/mediaworkbench/assets/io.github.buzzdead.MediaWorkbench.svg"]
+"share/metainfo" = ["packaging/io.github.buzzdead.MediaWorkbench.metainfo.xml"]

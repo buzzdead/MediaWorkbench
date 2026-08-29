@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=MediaWorkbench
+Comment=Resize, convert and optimize media
+GenericName=Media Converter
+Exec=mediaworkbench %F
+Icon=io.github.buzzdead.MediaWorkbench
+Terminal=false
+Type=Application
+Categories=AudioVideo;AudioVideoEditing;
+Keywords=image;video;convert;resize;compress;ffmpeg;imagemagick;
+MimeType=image/png;image/jpeg;image/webp;image/avif;image/gif;image/bmp;image/tiff;video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;
+StartupNotify=true

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.buzzdead.MediaWorkbench</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>MediaWorkbench</name>
+  <summary>Convert, resize, optimize, and export images and video locally</summary>
+  <developer id="io.github.buzzdead">
+    <name>MediaWorkbench contributors</name>
+  </developer>
+  <description>
+    <p>
+      MediaWorkbench is a local-first graphical workbench for common ImageMagick
+      and FFmpeg tasks. It offers visual image comparison, batch processing,
+      video conversion and trimming, hardware encoding, target-size output,
+      subtitle handling, and frame or animation export.
+    </p>
+    <p>Media files remain on the computer and are processed by local command-line tools.</p>
+  </description>
+  <launchable type="desktop-id">io.github.buzzdead.MediaWorkbench.desktop</launchable>
+  <provides>
+    <binary>mediaworkbench</binary>
+    <binary>mwb</binary>
+  </provides>
+  <categories>
+    <category>Graphics</category>
+    <category>AudioVideo</category>
+  </categories>
+  <url type="homepage">https://github.com/buzzdead/MediaWorkbench</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.3.0" date="2026-08-29">
+      <description><p>Feature-complete image and video workflows.</p></description>
+    </release>
+  </releases>
+</component>
