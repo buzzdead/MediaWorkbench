@@ -4,6 +4,13 @@ All notable user-facing changes are recorded here. MediaWorkbench follows
 [Semantic Versioning](https://semver.org/) once the first stable release is
 published.
 
+## [Unreleased]
+
+### Fixed
+
+- Add 128 px and 256 px PNG icon fallbacks for launchers that cannot render the
+  scalable application icon.
+
 ## [0.3.0] - 2026-08-29
 
 ### Added
