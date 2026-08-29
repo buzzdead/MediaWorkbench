@@ -178,8 +178,8 @@ The project uses a conventional `src` layout and builds an installable wheel
 containing the GUI and CLI launchers, desktop entry, AppStream metadata, and
 scalable icon. `packaging/arch/mediaworkbench-git/` contains the AUR-ready VCS
 package; the adjacent stable package is generated from each tagged release.
-Both declare ImageMagick and PySide6 as dependencies, with FFmpeg and pngquant
-optional.
+Both install ImageMagick, FFmpeg, and PySide6 as required dependencies, with
+pngquant optional for smaller lossy PNG output.
 
 Run the local release gate before tagging:
 

@@ -6,10 +6,9 @@ pkgdesc="Local-first ImageMagick and FFmpeg media workbench"
 arch=('any')
 url="https://github.com/buzzdead/MediaWorkbench"
 license=('GPL-3.0-or-later')
-depends=('python' 'python-pyside6' 'imagemagick')
+depends=('python' 'python-pyside6' 'imagemagick' 'ffmpeg')
 makedepends=('git' 'python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 optdepends=(
-  'ffmpeg: video inspection, conversion, trimming, and frame export'
   'pngquant: smaller lossy PNG output'
 )
 provides=('mediaworkbench')
