@@ -3,6 +3,16 @@
 A small, local-first Qt workbench for practical ImageMagick image operations
 and FFmpeg video conversion.
 
+## Screenshots
+
+### Image workflow
+
+![MediaWorkbench image comparison and batch optimization](docs/images/image-workflow.webp)
+
+### Video workflow
+
+![MediaWorkbench video conversion, trimming, and hardware encoding](docs/images/video-workflow.webp)
+
 ## Current features
 
 - Drag-and-drop or file-picker input

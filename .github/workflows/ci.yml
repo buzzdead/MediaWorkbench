@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install system validators
-        run: sudo apt-get update && sudo apt-get install -y desktop-file-utils appstream
+        run: sudo apt-get update && sudo apt-get install -y desktop-file-utils appstream libegl1
       - name: Install build and runtime dependencies
         run: python -m pip install --upgrade build PySide6
       - name: Unit tests
