@@ -80,7 +80,7 @@ and FFmpeg video conversion.
 ## Run on Arch Linux
 
 ```bash
-sudo pacman -S imagemagick python-pyside6
+sudo pacman -S imagemagick ffmpeg pyside6 qt6-multimedia-ffmpeg
 cd ~/Documents/LinuxApps/MediaWorkbench
 python run.py
 ```
@@ -178,8 +178,8 @@ The project uses a conventional `src` layout and builds an installable wheel
 containing the GUI and CLI launchers, desktop entry, AppStream metadata, and
 scalable icon. `packaging/arch/mediaworkbench-git/` contains the AUR-ready VCS
 package; the adjacent stable package is generated from each tagged release.
-Both install ImageMagick, FFmpeg, and PySide6 as required dependencies, with
-pngquant optional for smaller lossy PNG output.
+Both install ImageMagick, FFmpeg, PySide6, and Qt's FFmpeg multimedia backend
+as required dependencies, with pngquant optional for smaller lossy PNG output.
 
 Run the local release gate before tagging:
 

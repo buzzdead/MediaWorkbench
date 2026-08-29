@@ -1,0 +1,22 @@
+pkgbase = mediaworkbench
+	pkgdesc = Local-first ImageMagick and FFmpeg media workbench
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/buzzdead/MediaWorkbench
+	arch = any
+	license = GPL-3.0-or-later
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = python
+	depends = pyside6
+	depends = qt6-multimedia-ffmpeg
+	depends = imagemagick
+	depends = ffmpeg
+	optdepends = pngquant: smaller lossy PNG output
+	conflicts = mediaworkbench-git
+	source = mediaworkbench-0.3.0.tar.gz::https://github.com/buzzdead/MediaWorkbench/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = 895fc20883a5d01e763fd6e3d81c0647234a60fd474fe0f1c9f7b4cc422cc1ba
+
+pkgname = mediaworkbench

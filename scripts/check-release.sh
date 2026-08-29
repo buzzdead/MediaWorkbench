@@ -9,6 +9,7 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src \
 desktop-file-validate packaging/io.github.buzzdead.MediaWorkbench.desktop
 appstreamcli validate --no-net packaging/io.github.buzzdead.MediaWorkbench.metainfo.xml
 bash -n packaging/arch/mediaworkbench-git/PKGBUILD
+bash -n packaging/arch/mediaworkbench/PKGBUILD
 python -m build --wheel --no-isolation
 if python -m zipfile -l dist/mediaworkbench-*.whl | grep -q "io.github.mediaworkbench"; then
   echo "Release wheel contains stale pre-GitHub application identity files." >&2

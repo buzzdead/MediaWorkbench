@@ -1,0 +1,31 @@
+# Maintainer: MediaWorkbench contributors
+pkgname=mediaworkbench
+pkgver=0.3.0
+pkgrel=1
+pkgdesc="Local-first ImageMagick and FFmpeg media workbench"
+arch=('any')
+url="https://github.com/buzzdead/MediaWorkbench"
+license=('GPL-3.0-or-later')
+depends=('python' 'pyside6' 'qt6-multimedia-ffmpeg' 'imagemagick' 'ffmpeg')
+makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
+optdepends=('pngquant: smaller lossy PNG output')
+conflicts=('mediaworkbench-git')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('895fc20883a5d01e763fd6e3d81c0647234a60fd474fe0f1c9f7b4cc422cc1ba')
+
+build() {
+  cd "MediaWorkbench-$pkgver"
+  python -m build --wheel --no-isolation
+}
+
+check() {
+  cd "MediaWorkbench-$pkgver"
+  PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src \
+    python -m unittest discover -s tests
+}
+
+package() {
+  cd "MediaWorkbench-$pkgver"
+  python -m installer --destdir="$pkgdir" dist/*.whl
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
